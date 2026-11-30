@@ -1,0 +1,25 @@
+#include <iostream>
+
+#include <cstdlib>
+
+int main (){
+
+int const number = 10;
+
+int mass [number] = {0};
+
+std::cout << "Massive -\t";
+
+for (int i = 0; i < number; i++){
+
+mass [i] = rand() %10;
+
+std::cout<< mass [i];
+
+if (i < number-1){
+
+std::cout << " , ";}
+
+else { std::cout << " .\n";}
+
+};}
